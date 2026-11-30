@@ -2,8 +2,6 @@
 
 **Column-level lineage through procedural SQL, with every edge backed by evidence, and a Claude agent that answers lineage questions from the graph without guessing.**
 
-> 🎥 **Demo (3 min):** _add Loom / YouTube link_ · 🖼️ _add a GIF of the Streamlit explorer here_
-
 ## Why this exists
 
 Regulated companies have to prove where every number in a report comes from. Most of that logic sits inside thousands of lines of stored procedures, where catalog tools stop at table level and LLMs alone confidently invent edges. This engine does the opposite: a deterministic analyser extracts lineage, says what it could not see, and an agent answers questions only from evidence it can cite.
