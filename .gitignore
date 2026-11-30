@@ -50,3 +50,6 @@ stress/pg/torture*/
 
 # holdout runs (scripts/holdout/run.sh)
 .holdout-runs/
+
+# Local editor / assistant settings
+.claude/settings*.json

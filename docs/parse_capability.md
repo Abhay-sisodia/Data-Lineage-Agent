@@ -230,7 +230,7 @@ decision, not a defect in code.
 | Item | Risk if left open |
 |---|---|
 | **Nothing has been pushed to the remote** — every commit is local on `temporary_frontend` | The whole of this work, findings register included, exists on one machine. This is the largest *practical* risk on the page and the cheapest to retire |
-| `.claude/settings.json` was swept into commit `e3bc0b2` by a `git add -A` | Local tooling config in project history; flagged and never resolved |
+| Local editor settings were swept into commit `e3bc0b2` by a `git add -A` | Removed from the tree and now git-ignored |
 | `databricks` is not registered in the dialect seam | A Databricks file would be analysed under another dialect's register — PG-17's exact shape, now foreseeable rather than discovered |
 | **Row selection by rank** (`rn = 1`, `DISTINCT ON`, `ORDER BY ... LIMIT`) is unconventioned after four sightings | Neither the keys nor the analyser label it, so **nothing measures it either way** — the state in which a disagreement cannot be detected, which is how PG-10 and PG-11 went unnoticed |
 | Phase 0 has not been re-measured since 2026-09-25 | `scripts/exercise_corpus.py` needs the Oracle container. Three fixes have landed since (PG-03, PG-20, and the refusal dedup widening), each verified by proxy but none against the signed grid |
